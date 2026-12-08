@@ -1,0 +1,13 @@
+test_distinct_fixtures (test_p1.Contracts.test_distinct_fixtures) ... ok
+test_policy_cannot_enable_spend (test_p1.Contracts.test_policy_cannot_enable_spend) ... ok
+test_schemas (test_p1.Contracts.test_schemas) ... ok
+test_task_contract (test_p1.Contracts.test_task_contract) ... ok
+test_templates (test_p1.Contracts.test_templates) ... ok
+test_unapproved_profile_rejected (test_p1.Contracts.test_unapproved_profile_rejected) ... ok
+test_allowed_actions (test_p1.Policy.test_allowed_actions) ... ok
+test_denied_cases (test_p1.Policy.test_denied_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.050s
+
+OK

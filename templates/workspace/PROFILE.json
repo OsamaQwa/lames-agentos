@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "new-workspace",
+  "revision": 1,
+  "status": "draft",
+  "language": "unset",
+  "approval_ref": null,
+  "sections": {
+    "work": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "services": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "audience": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "goals": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "workload": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "tools": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    },
+    "boundaries": {
+      "status": "unknown",
+      "value": null,
+      "reason": "Not answered / لم تتم الإجابة"
+    }
+  }
+}

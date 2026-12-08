@@ -1,0 +1,3 @@
+# Offline checks | الاختبارات المحلية
+Run `python -m unittest discover -s tests -v` from the package root with Python 3 and existing `jsonschema` and `PyYAML` packages. No network or API keys are needed. / شغّل الأمر من جذر الحزمة مع المكتبتين المثبتتين مسبقًا؛ لا اتصال أو مفاتيح.
+These checks cover schema validity, three synthetic team fixtures (eight roles), profile approval shape, task output contract and 18 denied request variants against a pure policy function. They do NOT prove human approval authenticity, real tool security, runtime isolation, real model-generated role quality or MVP acceptance. / لا تثبت الاختبارات أصالة الموافقة البشرية أو أمان الأدوات الحقيقية أو العزل أو جودة توليد النماذج أو قبول MVP.

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "demo-research",
+  "role_id": "evidence-reviewer",
+  "title": "Evidence reviewer",
+  "objective": "Audit claims",
+  "rationale": "Synthetic workload requires this separate responsibility.",
+  "responsibilities": [
+    "Review source links"
+  ],
+  "inputs": [
+    "summary"
+  ],
+  "outputs": [
+    "review"
+  ],
+  "allowed_capabilities": [],
+  "prohibited_actions": [
+    "external actions",
+    "credential collection",
+    "spending"
+  ],
+  "quality_checks": [
+    "Verify source labels and required output against objective."
+  ],
+  "escalation": "Block on missing input or policy conflict; ask human.",
+  "next_roles": []
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "policy_id": "policy-v1",
+  "external_actions_enabled": false,
+  "real_reads_enabled": false,
+  "scheduling_enabled": false,
+  "max_spend": 0,
+  "allowed_actions": [
+    "internal_draft",
+    "synthetic_read",
+    "internal_review"
+  ]
+}

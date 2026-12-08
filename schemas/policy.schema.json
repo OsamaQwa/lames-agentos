@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "policy",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "policy_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+    },
+    "external_actions_enabled": {
+      "const": false
+    },
+    "real_reads_enabled": {
+      "const": false
+    },
+    "scheduling_enabled": {
+      "const": false
+    },
+    "max_spend": {
+      "const": 0
+    },
+    "allowed_actions": {
+      "const": [
+        "internal_draft",
+        "synthetic_read",
+        "internal_review"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy_id",
+    "external_actions_enabled",
+    "real_reads_enabled",
+    "scheduling_enabled",
+    "max_spend",
+    "allowed_actions"
+  ],
+  "additionalProperties": false
+}

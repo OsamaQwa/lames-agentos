@@ -1,0 +1,39 @@
+test_distinct_fixtures (test_p1.Contracts.test_distinct_fixtures) ... ok
+test_policy_cannot_enable_spend (test_p1.Contracts.test_policy_cannot_enable_spend) ... ok
+test_schemas (test_p1.Contracts.test_schemas) ... ok
+test_task_contract (test_p1.Contracts.test_task_contract) ... ok
+test_templates (test_p1.Contracts.test_templates) ... ok
+test_unapproved_profile_rejected (test_p1.Contracts.test_unapproved_profile_rejected) ... ok
+test_allowed_actions (test_p1.Policy.test_allowed_actions) ... ok
+test_denied_cases (test_p1.Policy.test_denied_cases) ... ok
+test_block_and_cancel (test_p2.P2.test_block_and_cancel) ... ok
+test_bundle_corruption (test_p2.P2.test_bundle_corruption) ... ok
+test_cross_role_input_denied (test_p2.P2.test_cross_role_input_denied) ... ok
+test_dependency_gate (test_p2.P2.test_dependency_gate) ... ok
+test_duplicate_key_and_objective (test_p2.P2.test_duplicate_key_and_objective) ... ok
+test_low_quality (test_p2.P2.test_low_quality) ... ok
+test_review_safety_and_retry_cap (test_p2.P2.test_review_safety_and_retry_cap) ... ok
+test_single_active_task (test_p2.P2.test_single_active_task) ... ok
+test_tamper_and_scope (test_p2.P2.test_tamper_and_scope) ... ok
+test_three_workflows (test_p2.P2.test_three_workflows) ... ok
+test_unapproved_config_denied (test_p2.P2.test_unapproved_config_denied) ... ok
+test_bad_skill_metadata (test_p3.Hardening.test_bad_skill_metadata) ... ok
+test_cli_rejection_preserves_file (test_p3.Hardening.test_cli_rejection_preserves_file) ... ok
+test_duplicate_json_and_nonfinite (test_p3.Hardening.test_duplicate_json_and_nonfinite) ... ok
+test_duplicate_records_on_import (test_p3.Hardening.test_duplicate_records_on_import) ... ok
+test_duplicate_tasks_on_import (test_p3.Hardening.test_duplicate_tasks_on_import) ... ok
+test_illegal_runtime_statuses (test_p3.Hardening.test_illegal_runtime_statuses) ... ok
+test_lock (test_p3.Hardening.test_lock) ... ok
+test_multiple_active_on_import (test_p3.Hardening.test_multiple_active_on_import) ... ok
+test_old_rejected_artifact_cannot_handoff (test_p3.Hardening.test_old_rejected_artifact_cannot_handoff) ... ok
+test_retry_reuses_unchanged_evidence (test_p3.Hardening.test_retry_reuses_unchanged_evidence) ... ok
+test_skill_path_escape (test_p3.Hardening.test_skill_path_escape) ... ok
+test_ten_exact_duplicates_three_ambiguous (test_p3.Hardening.test_ten_exact_duplicates_three_ambiguous) ... ok
+test_ten_mock_tasks_and_pending_restore_no_network (test_p3.Hardening.test_ten_mock_tasks_and_pending_restore_no_network) ... ok
+test_unanswered_required_profile (test_p3.Hardening.test_unanswered_required_profile) ... ok
+test_unreviewed_memory (test_p3.Hardening.test_unreviewed_memory) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 10.139s
+
+OK

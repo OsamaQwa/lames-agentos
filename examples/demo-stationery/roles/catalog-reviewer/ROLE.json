@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "demo-stationery",
+  "role_id": "catalog-reviewer",
+  "title": "Catalog reviewer",
+  "objective": "Check record consistency",
+  "rationale": "Synthetic workload requires this separate responsibility.",
+  "responsibilities": [
+    "Review attributes and duplicates"
+  ],
+  "inputs": [
+    "catalog draft"
+  ],
+  "outputs": [
+    "review"
+  ],
+  "allowed_capabilities": [],
+  "prohibited_actions": [
+    "external actions",
+    "credential collection",
+    "spending"
+  ],
+  "quality_checks": [
+    "Verify source labels and required output against objective."
+  ],
+  "escalation": "Block on missing input or policy conflict; ask human.",
+  "next_roles": []
+}

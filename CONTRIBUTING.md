@@ -1,0 +1,5 @@
+# Contributing | المساهمة
+
+Propose changes with fictional examples, clear scope and a test. Run `python -m unittest discover -s tests -v`. Update Arabic and English guides together; document capability claims with reproducible evidence. Never include secrets, personal or customer data, proprietary internal workflows, or unapproved vendor calls. Do not add external action, network dispatch or recurring execution without separate architecture and safety review. Discuss vulnerabilities privately via SECURITY.md. Keep pull requests small and list limitations. Public beta feedback and contributions are welcome under Apache-2.0; review is required before merging.
+
+اقترح تغييرًا محددًا بأمثلة وهمية واختبار. شغّل الأمر أعلاه. حدّث الدليل العربي والإنجليزي معًا وأثبت ادعاءات القدرات بأدلة قابلة للتكرار. لا أسرار أو بيانات شخصية أو عملاء أو عمليات داخلية خاصة أو اتصالات غير مصرح بها. لا إجراءات خارجية أو جدولة دون مراجعة منفصلة للمعمارية والأمان. ناقش الثغرات بصورة خاصة وفق SECURITY.md. اجعل التغييرات صغيرة واذكر القيود. نرحب بملاحظات ومساهمات النسخة التجريبية العامة بموجب Apache-2.0؛ تتطلب التغييرات مراجعة قبل الدمج.

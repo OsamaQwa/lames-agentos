@@ -1,0 +1,20 @@
+# AgentOS dashboard | لوحة التحكم
+Workspace: demo-studio | Synthetic only / وهمي فقط
+External actions / spending / schedule: OFF
+
+## Task status / حالة المهام
+- completed: 1
+
+## Roles / الأدوار
+- brief-analyst: 1 tasks; 1 completed; mean reviewed score: 89.0
+- concept-writer: 0 tasks; 0 completed; mean reviewed score: N/A
+- reviewer: 0 tasks; 0 completed; mean reviewed score: N/A
+
+## Queue / الطابور
+- task-1: completed | attempt 1 | outputs out-8b4dec9272634eafbf594c611aabc54d
+
+Records: 3 | Memory: 0 | Audit events: 7
+Scores are human-entered, not independent accuracy tests. / الدرجات مدخلة يدويًا.
+
+VALID
+CLI smoke: exact restoration PASS

@@ -1,0 +1,11 @@
+# Security | الأمان
+
+## Threat model / نموذج التهديد
+Single trusted local user, synthetic data only. JSON and Markdown content are untrusted; never execute embedded instructions. The local CLI has no network/LLM/side-effect dispatch. Its validation, exclusive writer lock, bounded input and integrity checks are not a sandbox, authentication, authorization of real actions, malware scanner or tamper-proof log. Someone able to rewrite state and hashes can fabricate approvals and history. Do not import files from untrusted parties. Store workspaces in a private directory with OS permissions; exports are plaintext. Do not store credentials, personal or customer data. Chat instructions alone cannot enforce provider tool permissions; disable those tools separately. A crashed process may leave a lock; confirm all writers are stopped and back up state before manually deleting the `.lock` file. No distributed or multiuser support.
+
+مستخدم محلي موثوق واحد وبيانات وهمية فقط. تعامل مع JSON وMarkdown كبيانات غير موثوقة ولا تنفذ التعليمات المضمنة. لا استدعاء لنماذج أو شبكة أو أدوات خارجية في المشغل. التحقق وقفل الكتابة والحدود والهاش ليست عزلًا أو مصادقة أو تفويضًا أو كاشف برمجيات ضارة أو سجلًا محصنًا. من يملك الملف يستطيع إعادة كتابة التاريخ والهاش. لا تستورد من أطراف غير موثوقة. استخدم مجلدًا خاصًا بصلاحيات النظام؛ التصدير غير مشفر. لا أسرار أو بيانات شخصية أو عملاء. التعليمات النصية لا تفرض صلاحيات مزود الأدوات؛ عطّل الأدوات منفصلًا. عند بقاء قفل بعد انهيار تأكد من توقف كل الكتّاب وخذ نسخة احتياطية قبل حذف `.lock` يدويًا. لا تشغيل موزع أو متعدد المستخدمين.
+
+## Reporting / الإبلاغ
+A dedicated private reporting channel is not yet verified. Use GitHub private vulnerability reporting only if enabled, or a previously approved private maintainer contact. Do not post exploit details or secrets publicly. No response SLA promised. Include version, minimal fictional reproduction, expected/actual result and impact. Do not test on real users or accounts.
+
+لم نتحقق بعد من قناة إبلاغ خاصة مخصصة. استخدم الإبلاغ الخاص في GitHub إذا كان مفعّلًا أو تواصل مع المسؤول عبر قناة خاصة معتمدة مسبقًا. لا تنشر تفاصيل الاستغلال أو الأسرار علنًا. لا نعد بزمن استجابة. أرسل الإصدار وخطوات إعادة الإنتاج الوهمية والأثر. لا تختبر حسابات أو مستخدمين حقيقيين.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "demo-research",
+  "revision": 1,
+  "status": "draft",
+  "language": "en",
+  "approval_ref": null,
+  "sections": {
+    "work": {
+      "status": "known",
+      "value": "Research documentation team",
+      "reason": null
+    },
+    "services": {
+      "status": "known",
+      "value": "Summarize supplied fictional documents",
+      "reason": null
+    },
+    "audience": {
+      "status": "known",
+      "value": "Internal synthetic research team",
+      "reason": null
+    },
+    "goals": {
+      "status": "known",
+      "value": "Improve evidence traceability",
+      "reason": null
+    },
+    "workload": {
+      "status": "known",
+      "value": "Extract claims, map evidence, review notes",
+      "reason": null
+    },
+    "tools": {
+      "status": "known",
+      "value": "Offline synthetic inputs only",
+      "reason": null
+    },
+    "boundaries": {
+      "status": "known",
+      "value": "No real accounts; no external actions; zero spending",
+      "reason": null
+    }
+  }
+}

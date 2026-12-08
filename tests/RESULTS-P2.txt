@@ -1,0 +1,24 @@
+test_distinct_fixtures (test_p1.Contracts.test_distinct_fixtures) ... ok
+test_policy_cannot_enable_spend (test_p1.Contracts.test_policy_cannot_enable_spend) ... ok
+test_schemas (test_p1.Contracts.test_schemas) ... ok
+test_task_contract (test_p1.Contracts.test_task_contract) ... ok
+test_templates (test_p1.Contracts.test_templates) ... ok
+test_unapproved_profile_rejected (test_p1.Contracts.test_unapproved_profile_rejected) ... ok
+test_allowed_actions (test_p1.Policy.test_allowed_actions) ... ok
+test_denied_cases (test_p1.Policy.test_denied_cases) ... ok
+test_block_and_cancel (test_p2.P2.test_block_and_cancel) ... ok
+test_bundle_corruption (test_p2.P2.test_bundle_corruption) ... ok
+test_cross_role_input_denied (test_p2.P2.test_cross_role_input_denied) ... ok
+test_dependency_gate (test_p2.P2.test_dependency_gate) ... ok
+test_duplicate_key_and_objective (test_p2.P2.test_duplicate_key_and_objective) ... ok
+test_low_quality (test_p2.P2.test_low_quality) ... ok
+test_review_safety_and_retry_cap (test_p2.P2.test_review_safety_and_retry_cap) ... ok
+test_single_active_task (test_p2.P2.test_single_active_task) ... ok
+test_tamper_and_scope (test_p2.P2.test_tamper_and_scope) ... ok
+test_three_workflows (test_p2.P2.test_three_workflows) ... ok
+test_unapproved_config_denied (test_p2.P2.test_unapproved_config_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.204s
+
+OK

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "demo-stationery",
+  "revision": 1,
+  "status": "draft",
+  "language": "en",
+  "approval_ref": null,
+  "sections": {
+    "work": {
+      "status": "known",
+      "value": "Stationery shop",
+      "reason": null
+    },
+    "services": {
+      "status": "known",
+      "value": "Maintain product catalog",
+      "reason": null
+    },
+    "audience": {
+      "status": "known",
+      "value": "Synthetic retail catalog users",
+      "reason": null
+    },
+    "goals": {
+      "status": "known",
+      "value": "Reduce missing attributes",
+      "reason": null
+    },
+    "workload": {
+      "status": "known",
+      "value": "Normalize catalog rows and review drafts",
+      "reason": null
+    },
+    "tools": {
+      "status": "known",
+      "value": "Offline synthetic inputs only",
+      "reason": null
+    },
+    "boundaries": {
+      "status": "known",
+      "value": "No real accounts; no external actions; zero spending",
+      "reason": null
+    }
+  }
+}

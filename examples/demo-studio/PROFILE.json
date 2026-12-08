@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "demo-studio",
+  "revision": 1,
+  "status": "draft",
+  "language": "en",
+  "approval_ref": null,
+  "sections": {
+    "work": {
+      "status": "known",
+      "value": "Design studio",
+      "reason": null
+    },
+    "services": {
+      "status": "known",
+      "value": "Draft design briefs",
+      "reason": null
+    },
+    "audience": {
+      "status": "known",
+      "value": "Small fictional bakery brands",
+      "reason": null
+    },
+    "goals": {
+      "status": "known",
+      "value": "Reduce brief omissions",
+      "reason": null
+    },
+    "workload": {
+      "status": "known",
+      "value": "Review fictional briefs and draft concepts",
+      "reason": null
+    },
+    "tools": {
+      "status": "known",
+      "value": "Offline synthetic inputs only",
+      "reason": null
+    },
+    "boundaries": {
+      "status": "known",
+      "value": "No real accounts; no external actions; zero spending",
+      "reason": null
+    }
+  }
+}
